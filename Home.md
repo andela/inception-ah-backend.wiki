@@ -99,9 +99,7 @@ feat(kafka): implement exactly once delivery
 
 [Delivers #130635935]
 ```
-`#[STORY_ID] [Story description]`
-### Example
-``
+
 
 ### Environment Variables 
 ```
